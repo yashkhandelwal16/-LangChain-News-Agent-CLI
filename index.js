@@ -86,7 +86,7 @@ async function startTerminalChat() {
       });
 
       const lastMessage = response.messages[response.messages.length - 1];
-      console.log(`\n🤖 Agent:\n${lastMessage.content}`);
+      console.log(`\n🤖 Agent:\n${lastMessage.text}`);
     } catch (err) {
       console.error(`\n❌ Error processing query: ${err.message}`);
     }

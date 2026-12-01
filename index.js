@@ -44,7 +44,7 @@ const serpApiNewsTool = tool(
 
 // 2. Initialize Gemini Model via LangChain
 const model = new ChatGoogleGenerativeAI({
-  model: "gemini-2.5-flash",
+  model: "gemini-3.5-flash-lite",
   apiKey: process.env.GOOGLE_API_KEY,
   temperature: 0.2,
 });
@@ -69,4 +69,4 @@ async function runAgent(userInput) {
 }
 
 // Example Execution
-runAgent("What are the top technological developments in AI announced this week?");
+runAgent("there is url : https://github.com/yashkhandelwal16, go to url and give details of particular github account owner everything?");

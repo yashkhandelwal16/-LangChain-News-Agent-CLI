@@ -68,7 +68,8 @@ async function startTerminalChat() {
   console.log("==================================================\n");
 
   while (true) {
-    const userInput = await rl.question("\n You: ");
+    const userInput = await rl.question("\n╭─ You\n│ ");
+    output.write(`╰${"─".repeat(Math.max(1, (output.columns ?? 80) - 1))}\n`);
 
     // Check for exit command
     if (userInput.trim().toLowerCase() === "exit" || userInput.trim().toLowerCase() === "quit") {

@@ -76,7 +76,9 @@ Example session:
 Ask any question. Type 'exit' or 'quit' to end.
 ==================================================
 
- You: What are today's biggest technology news stories?
+╭─ You
+│ What are today's biggest technology news stories?
+╰───────────────────────────────────────────────────────────────────────────────
 
 🤖 Agent:
 [Current news summary based on Google News search results]
